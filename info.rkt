@@ -1,5 +1,7 @@
 #lang info
 
+(define name "lin")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `lin/` subdirectory.
 (define collection 'multi)
