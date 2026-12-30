@@ -56,7 +56,7 @@ BREAK 字段是 UART 层面的产物（13 个显性位），由传输层处理�
 ## API 手册与开发验证
 
 本库通过 `lin/info.rkt` 注册
-[Scribble API 手册](lin/scribblings/lin.scrbl)。安装后可使用
+[Scribble API 手册](lin-doc/scribblings/lin.scrbl)。安装后可使用
 `raco docs lin` 查阅函数契约、诊断帧、校验和选择与错误行为。
 
 [可执行入门示例](examples/quickstart.rkt)是 README 中受保护 ID、
