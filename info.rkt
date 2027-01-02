@@ -15,4 +15,4 @@
 ;; Documentation is declared in lin/info.rkt (collection level) — `raco
 ;; setup` only discovers scribblings from a collection's own info.rkt for
 ;; `collection 'multi` packages.
-(define test-omit-paths '("lin/scribblings"))
+(define test-omit-paths '("lin-doc"))

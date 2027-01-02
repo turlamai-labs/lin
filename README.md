@@ -70,7 +70,7 @@ on-wire bit count (break included) for timing estimates at up to
 
 ## API reference and development
 
-The collection registers its [Scribble API manual](lin/scribblings/lin.scrbl)
+The collection registers its [Scribble API manual](lin-doc/scribblings/lin.scrbl)
 through `lin/info.rkt`. After installation, use `raco docs lin` to find
 the reference for contracts, diagnostic frames, checksum choices and errors.
 
